@@ -43,7 +43,7 @@ Instead of trusting summaries from a single chatbot, **TraceProof** separates **
 ## Quick Start (Zero `pip` Dependencies, Python 3.10+)
 
 ```bash
-# 1. Unit, regression & AppSec tests (69 tests), Gold Set v0.1 + v0.2 gates, and CI hygiene scan
+# 1. Unit, regression & AppSec tests (70 tests), Gold Set v0.1 + v0.2 gates, and CI hygiene scan
 PYTHONPATH=src python -m unittest discover -s tests -p "test_*.py" -v
 PYTHONPATH=src python -m traceproof benchmark --gold-set benchmarks/gold_set_v01.json
 PYTHONPATH=src python -m traceproof benchmark --gold-set benchmarks/gold_set_v02.json
