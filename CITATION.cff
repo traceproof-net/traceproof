@@ -7,6 +7,13 @@ date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/traceproof-net/traceproof"
 url: "https://traceproof.net"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25730747"
+    description: "Frozen CC-BY-4.0 dataset snapshot on Zenodo (v0.2.0-preview)"
+  - type: doi
+    value: "10.5281/zenodo.25730746"
+    description: "Zenodo Concept DOI representing all versions of the TraceProof dataset"
 abstract: >-
   TraceProof is an open-science, zero-AI-prose evidence atlas indexing verbatim,
   deterministically anchored primary toxicology findings for emerging PFAS

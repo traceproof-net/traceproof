@@ -43,7 +43,7 @@ Zamiast ufać streszczeniom pojedynczego chatbota, **TraceProof** oddziela **czy
 ## Szybki start (zero zależności `pip`, Python 3.10+)
 
 ```bash
-# 1. Testy jednostkowe, regresyjne i AppSec (69 testów), bramki Gold Set v0.1 + v0.2 i skan higieny CI
+# 1. Testy jednostkowe, regresyjne i AppSec (70 testów), bramki Gold Set v0.1 + v0.2 i skan higieny CI
 PYTHONPATH=src python -m unittest discover -s tests -p "test_*.py" -v
 PYTHONPATH=src python -m traceproof benchmark --gold-set benchmarks/gold_set_v01.json
 PYTHONPATH=src python -m traceproof benchmark --gold-set benchmarks/gold_set_v02.json

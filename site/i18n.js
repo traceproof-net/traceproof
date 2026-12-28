@@ -646,7 +646,7 @@
       "And no, I have no professional or financial ties to the chemical or plastics industry. I’m in IT."
     ],
     citeHeading: "How to cite",
-    citeText: (r,d,u)=>"TraceProof, "+r+", data from "+d+". "+u,
+    citeText: (r,d,u)=>"TraceProof, "+r+", data from "+d+". DOI: 10.5281/zenodo.25730747. "+u,
     citeCopy: "Copy citation",
     citeNote: "Numbers describe the papers we have screened, not the whole literature. To cite a result, cite the original study."
   };
@@ -1293,7 +1293,7 @@
       "Nie, nie mam powiązań ani zawodowych, ani finansowych z branżą chemiczną ani tworzyw sztucznych. Jestem z IT."
     ],
     citeHeading: "Jak cytować",
-    citeText: (r,d,u)=>"TraceProof, "+r+", dane z "+d+". "+u,
+    citeText: (r,d,u)=>"TraceProof, "+r+", dane z "+d+". DOI: 10.5281/zenodo.25730747. "+u,
     citeCopy: "Kopiuj",
     citeNote: "Liczby opisują prace, które przejrzeliśmy, a nie całą literaturę. Cytując wynik, podaj oryginalne badanie."
   };
