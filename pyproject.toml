@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceproof"
+version = "0.2.0"
+description = "Open-science, zero-AI-prose evidence atlas for PFAS replacements and microplastics."
+readme = "README.md"
+license = { text = "MIT AND OFL-1.1" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+traceproof = "traceproof.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+traceproof = ["web/*", "web/icons/*", "web/fonts/*"]

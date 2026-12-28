@@ -1,0 +1,1884 @@
+{
+  "vocab_version": "1.0.0",
+  "created": "2026-12-24",
+  "adr_ref": "ADR-007",
+  "pfas_context_terms": [
+    "PFAS",
+    "PFCA",
+    "PFSA",
+    "PFECA",
+    "diPAP",
+    "per- and polyfluoroalkyl",
+    "perfluoro*",
+    "polyfluoro*",
+    "perfluorinated",
+    "polyfluorinated",
+    "fluorochemical",
+    "fluorotelomer",
+    "fluoropolymer",
+    "ether sulfonate",
+    "hexafluoropropylene",
+    "4,8-dioxa",
+    "ultrashort-chain",
+    "ultra-short-chain",
+    "fluoroalkyl",
+    "ether carboxylic"
+  ],
+  "mp_np_context_terms": [
+    "microplastic",
+    "microplastics",
+    "nanoplastic",
+    "nanoplastics",
+    "micro-plastic",
+    "nano-plastic",
+    "plastic particle",
+    "plastic particles",
+    "microbead",
+    "microbeads",
+    "microfiber",
+    "microfibers",
+    "microfibre",
+    "microfibres",
+    "tire wear particle",
+    "tyre wear particle",
+    "tire and road wear"
+  ],
+  "substances": [
+    {
+      "id": "DTXSID70880215",
+      "label": "HFPO-DA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "13252-13-6"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID40108559",
+          "cas": "62037-80-3",
+          "label": "HFPO-DA ammonium salt"
+        }
+      ],
+      "aliases_cs": [
+        "HFPO-DA",
+        "HFPO DA",
+        "GenX",
+        "genx",
+        "FRD-902",
+        "FRD-903",
+        "NH4-HFPO-DA",
+        "HFPO-DA-NH4",
+        "GenX-NH4"
+      ],
+      "aliases_ci": [
+        "hexafluoropropylene oxide dimer acid",
+        "perfluoro-2-propoxypropanoic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "epmc_query_terms": [
+        "HFPO-DA",
+        "GenX",
+        "hexafluoropropylene oxide dimer acid"
+      ]
+    },
+    {
+      "id": "DTXSID40881350",
+      "label": "ADONA / DONA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "919005-14-4"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID00874026",
+          "cas": "958445-44-8",
+          "label": "ADONA ammonium salt"
+        }
+      ],
+      "aliases_cs": [
+        "ADONA",
+        "DONA",
+        "NaDONA"
+      ],
+      "aliases_ci": [
+        "4,8-dioxa-3H-perfluorononanoic acid",
+        "4,8-dioxa-3H-perfluorononanoate",
+        "branched ADONA",
+        "ammonium 4,8-dioxa-3H-perfluorononanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID80892506",
+      "label": "6:2 Cl-PFESA (F-53B major)",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "756426-58-1"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID60881236",
+          "cas": "73606-19-6",
+          "label": "6:2 Cl-PFESA potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "6:2 Cl-PFESA",
+        "6:2Cl-PFESA",
+        "9Cl-PF3ONS",
+        "F-53B",
+        "F53B",
+        "6:2 Cl-PFAES",
+        "F53-B"
+      ],
+      "aliases_ci": [
+        "6:2 chlorinated polyfluorinated ether sulfonate",
+        "9-chlorohexadecafluoro-3-oxanonane-1-sulfonic acid"
+      ],
+      "require_context": false,
+      "mixture_aliases_cs": [
+        "F-53B",
+        "F53B",
+        "F53-B"
+      ],
+      "default_is_mixture": false,
+      "enabled": true,
+      "epmc_query_terms": [
+        "6:2 Cl-PFESA",
+        "9Cl-PF3ONS",
+        "F-53B",
+        "F53B",
+        "6:2 chlorinated polyfluorinated ether sulfonate"
+      ]
+    },
+    {
+      "id": "DTXSID40892507",
+      "label": "8:2 Cl-PFESA (F-53B minor)",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "763051-92-9"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID00892447",
+          "cas": "83329-89-9",
+          "label": "8:2 Cl-PFESA potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "8:2 Cl-PFESA",
+        "8:2Cl-PFESA",
+        "11Cl-PF3OUdS",
+        "8:2 Cl-PFAES"
+      ],
+      "aliases_ci": [
+        "8:2 chlorinated polyfluorinated ether sulfonate",
+        "11-chloroeicosafluoro-3-oxaundecane-1-sulfonic acid"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID5030030",
+      "label": "PFBS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "375-73-5",
+        "59933-66-3"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID3037707",
+          "cas": "29420-49-3",
+          "label": "PFBS potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "PFBS",
+        "K-PFBS"
+      ],
+      "aliases_ci": [
+        "perfluorobutane sulfonic acid",
+        "perfluorobutanesulfonic acid",
+        "perfluorobutane sulfonate",
+        "perfluorobutanesulfonate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID8062600",
+      "label": "PFPeS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "2706-91-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFPeS"
+      ],
+      "aliases_ci": [
+        "perfluoropentane sulfonic acid",
+        "perfluoropentanesulfonic acid",
+        "perfluoropentane sulfonate",
+        "perfluoropentanesulfonate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID8059920",
+      "label": "PFHpS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "375-92-8"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID9069392",
+          "cas": "60270-55-5",
+          "label": "PFHpS potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "PFHpS"
+      ],
+      "aliases_ci": [
+        "perfluoroheptane sulfonic acid",
+        "perfluoroheptanesulfonic acid",
+        "perfluoroheptane sulfonate",
+        "perfluoroheptanesulfonate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID3031862",
+      "label": "PFHxA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "307-24-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFHxA"
+      ],
+      "aliases_ci": [
+        "perfluorohexanoic acid",
+        "perfluorohexanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID4059916",
+      "label": "PFBA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "375-22-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFBA"
+      ],
+      "aliases_ci": [
+        "perfluorobutanoic acid",
+        "heptafluorobutyric acid",
+        "perfluorobutanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID6062599",
+      "label": "PFPeA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "2706-90-3"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFPeA"
+      ],
+      "aliases_ci": [
+        "perfluoropentanoic acid",
+        "perfluoropentanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID1037303",
+      "label": "PFHpA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "375-85-9"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFHpA"
+      ],
+      "aliases_ci": [
+        "perfluoroheptanoic acid",
+        "perfluoroheptanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID8059970",
+      "label": "PFPrA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "422-64-0"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFPrA"
+      ],
+      "aliases_ci": [
+        "perfluoropropanoic acid",
+        "perfluoropropionic acid",
+        "pentafluoropropionic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID9041578",
+      "label": "TFA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "cas": [
+        "76-05-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [],
+      "aliases_ci": [
+        "trifluoroacetic acid",
+        "trifluoroacetate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "tfa_calibration_cohort": "pfas_tfa",
+      "short_aliases_cs": [
+        "TFA"
+      ],
+      "full_names_ci": [
+        "trifluoroacetic acid",
+        "trifluoroacetate"
+      ],
+      "require_full_name_in_doc": true,
+      "require_exposure_proximity_chars": 120,
+      "local_exclude_blocks_match": true,
+      "context_terms_override": [
+        "PFAS",
+        "PFCA",
+        "PFSA",
+        "PFECA",
+        "diPAP",
+        "per- and polyfluoroalkyl",
+        "perfluoro*",
+        "polyfluoro*",
+        "perfluorinated",
+        "polyfluorinated",
+        "fluorochemical",
+        "fluorotelomer",
+        "fluoropolymer",
+        "ether sulfonate",
+        "hexafluoropropylene",
+        "4,8-dioxa",
+        "ultrashort-chain",
+        "ultra-short-chain",
+        "fluoroalkyl",
+        "ether carboxylic",
+        "HFO",
+        "HFO-1234yf",
+        "refrigerant",
+        "rainwater",
+        "surface water",
+        "groundwater",
+        "fluorinated"
+      ],
+      "doc_exclude_phrases_ci": [
+        "trans fatty acid",
+        "trans fatty acids",
+        "trans-fatty acid",
+        "trans-fatty acids",
+        "total fatty acid",
+        "total fatty acids",
+        "halothane",
+        "isoflurane",
+        "desflurane",
+        "sevoflurane",
+        "tissue factor activity"
+      ],
+      "exclude_phrases_ci": [
+        "trans fatty acid",
+        "trans fatty acids",
+        "trans-fatty acid",
+        "trans-fatty acids",
+        "total fatty acid",
+        "total fatty acids",
+        "0.1% TFA",
+        "0.05% TFA",
+        "0.2% TFA",
+        "0.5% TFA",
+        "1% TFA",
+        "0.1% (v/v) TFA",
+        "0.05% (v/v) TFA",
+        "2 M TFA",
+        "4 M TFA",
+        "TFA hydrolysis",
+        "acid hydrolysis",
+        "protein precipitation",
+        "trifluoroacetyl",
+        "d-TFA",
+        "TFA salt",
+        "TFA salts",
+        "mobile phase",
+        "eluent",
+        "HPLC",
+        "LC-MS",
+        "LC-MS/MS",
+        "UPLC",
+        "RP-HPLC",
+        "deprotection",
+        "cleavage",
+        "Fmoc",
+        "Boc",
+        "peptide synthesis",
+        "solid-phase peptide",
+        "NMR",
+        "halothane",
+        "isoflurane",
+        "desflurane",
+        "sevoflurane",
+        "tissue factor activity"
+      ]
+    },
+    {
+      "id": "DTXSID5044572",
+      "label": "6:2 FTOH",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "647-42-7"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "6:2 FTOH",
+        "6:2FTOH"
+      ],
+      "aliases_ci": [
+        "6:2 fluorotelomer alcohol"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID6067331",
+      "label": "6:2 FTS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "27619-97-2"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "6:2 FTS",
+        "6:2FTS",
+        "6:2 FTSA",
+        "6:2FTSA"
+      ],
+      "aliases_ci": [
+        "6:2 fluorotelomer sulfonic acid",
+        "6:2 fluorotelomer sulfonate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID30891564",
+      "label": "4:2 FTS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "757124-72-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "4:2 FTS",
+        "4:2FTS",
+        "4:2 FTSA",
+        "4:2FTSA"
+      ],
+      "aliases_ci": [
+        "4:2 fluorotelomer sulfonic acid",
+        "4:2 fluorotelomer sulfonate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID00192353",
+      "label": "8:2 FTS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "39108-34-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "8:2 FTS",
+        "8:2FTS",
+        "8:2 FTSA",
+        "8:2FTSA"
+      ],
+      "aliases_ci": [
+        "8:2 fluorotelomer sulfonic acid",
+        "8:2 fluorotelomer sulfonate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID4041284",
+      "label": "6:2 FTAB",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "34455-29-3"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "6:2 FTAB",
+        "6:2FTAB"
+      ],
+      "aliases_ci": [
+        "6:2 fluorotelomer sulfonamide alkylbetaine"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID50561590",
+      "label": "6:2 diPAP",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "57677-95-9"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "6:2 diPAP",
+        "6:2diPAP"
+      ],
+      "aliases_ci": [
+        "6:2 fluorotelomer phosphate diester",
+        "6:2 polyfluoroalkyl phosphate diester"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID90218051",
+      "label": "8:2 diPAP",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "678-41-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "8:2 diPAP",
+        "8:2diPAP"
+      ],
+      "aliases_ci": [
+        "8:2 fluorotelomer phosphate diester",
+        "8:2 polyfluoroalkyl phosphate diester"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID60882627",
+      "label": "C6O4",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "1190931-41-9"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID00882626",
+          "cas": "1190931-27-1",
+          "label": "C6O4 ammonium salt"
+        }
+      ],
+      "aliases_cs": [
+        "C6O4",
+        "cC6O4",
+        "C6O4-NH4"
+      ],
+      "aliases_ci": [
+        "perfluoro([5-methoxy-1,3-dioxolan-4-yl]oxy)acetic acid",
+        "ammonium C6O4"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID70275965",
+      "label": "PFECHS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "646-83-3"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": null,
+          "cas": "335-24-0",
+          "label": "PFECHS potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "PFECHS"
+      ],
+      "aliases_ci": [
+        "perfluoroethylcyclohexanesulfonic acid",
+        "perfluoro-4-ethylcyclohexanesulfonic acid",
+        "perfluoroethylcyclohexane sulfonate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID10892352",
+      "label": "PFESA-BP2",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "749836-20-2"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "Nafion BP2",
+        "PFMO2OSA",
+        "H-PFMO2OSA",
+        "PFESA-BP2",
+        "PFESA BP2",
+        "PFESA BP 2",
+        "Nafion BP 2"
+      ],
+      "aliases_ci": [
+        "Nafion byproduct 2",
+        "Nafion by-product 2"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "epmc_query_terms": [
+        "PFESA-BP2",
+        "Nafion byproduct 2",
+        "Nafion BP2",
+        "PFMO2OSA"
+      ]
+    },
+    {
+      "id": "DTXSID00408562",
+      "label": "PFMOAA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "674-13-5"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFMOAA"
+      ],
+      "aliases_ci": [
+        "perfluoro-2-methoxyacetic acid"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID70191136",
+      "label": "PFMOPrA (PFMPA / PF4OPeA)",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "377-73-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFMOPrA",
+        "PFMPA",
+        "PF4OPeA"
+      ],
+      "aliases_ci": [
+        "perfluoro-3-methoxypropanoic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID60500450",
+      "label": "PFMOBA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "863090-89-5"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFMOBA"
+      ],
+      "aliases_ci": [
+        "perfluoro-4-methoxybutanoic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID00892442",
+      "label": "HFPO-TA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "13252-14-7"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "HFPO-TA",
+        "HFPOTA"
+      ],
+      "aliases_ci": [
+        "hexafluoropropylene oxide trimer acid"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID70276659",
+      "label": "HFPO-TeA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "65294-16-8"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "HFPO-TeA"
+      ],
+      "aliases_ci": [
+        "hexafluoropropylene oxide tetramer acid"
+      ],
+      "require_context": false,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID30880251",
+      "label": "FBSA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "30334-69-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "FBSA"
+      ],
+      "aliases_ci": [
+        "perfluorobutanesulfonamide",
+        "perfluorobutane sulfonamide"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID50469320",
+      "label": "FHxSA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": true,
+      "cas": [
+        "41997-13-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "FHxSA"
+      ],
+      "aliases_ci": [
+        "perfluorohexanesulfonamide",
+        "perfluorohexane sulfonamide"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID30870531",
+      "label": "PFPrS",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "enabled": true,
+      "cas": [
+        "423-41-6"
+      ],
+      "pubchem_cid": 9859771,
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFPrS",
+        "K-PFPrS"
+      ],
+      "aliases_ci": [
+        "perfluoropropanesulfonic acid",
+        "perfluoropropane sulfonic acid",
+        "perfluoropropanesulfonate",
+        "perfluoropropane sulfonate",
+        "heptafluoropropane-1-sulfonic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false
+    },
+    {
+      "id": "DTXSID90723993",
+      "label": "PFO4DA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "enabled": true,
+      "cas": [
+        "39492-90-5"
+      ],
+      "pubchem_cid": 57358057,
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFO4DA"
+      ],
+      "aliases_ci": [
+        "perfluoro-3,5,7,9-tetraoxadecanoic acid",
+        "perfluoro-3,5,7,9-butaoxadecanoic acid",
+        "perfluoro-3,5,7,9-tetraoxadecanoate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false
+    },
+    {
+      "id": "DTXSID50723994",
+      "label": "PFO5DoA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "enabled": true,
+      "cas": [
+        "39492-91-6"
+      ],
+      "pubchem_cid": 57358058,
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFO5DoA",
+        "PFO5DoDA"
+      ],
+      "aliases_ci": [
+        "perfluoro-3,5,7,9,11-pentaoxadodecanoic acid",
+        "perfluoro(3,5,7,9,11-pentaoxadodecanoic) acid",
+        "perfluoro-3,5,7,9,11-pentaoxadodecanoate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false
+    },
+    {
+      "id": "DTXSID30892354",
+      "label": "PFESA-BP1",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "enabled": true,
+      "cas": [
+        "29311-67-9"
+      ],
+      "pubchem_cid": 61890,
+      "salt_forms": [],
+      "aliases_cs": [
+        "Nafion BP1",
+        "Nafion BP 1",
+        "PFESA-BP1",
+        "PFESA BP1",
+        "PFESA BP 1"
+      ],
+      "aliases_ci": [
+        "Nafion byproduct 1",
+        "Nafion by-product 1",
+        "perfluoro-3,6-dioxa-4-methyl-7-octene-1-sulfonic acid",
+        "perfluoro-3,6-dioxa-4-methyl-7-octenesulfonic acid"
+      ],
+      "epmc_query_terms": [
+        "PFESA-BP1",
+        "Nafion byproduct 1",
+        "Nafion BP1",
+        "perfluoro-3,6-dioxa-4-methyl-7-octene-1-sulfonic acid"
+      ],
+      "require_context": true,
+      "default_is_mixture": false
+    },
+    {
+      "id": "DTXSID50379814",
+      "label": "PFEESA",
+      "domain": "pfas",
+      "cohort": "pfas_replacement",
+      "enabled_v0": false,
+      "enabled": true,
+      "cas": [
+        "113507-82-7"
+      ],
+      "pubchem_cid": 2776108,
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFEESA"
+      ],
+      "aliases_ci": [
+        "perfluoro(2-ethoxyethane)sulfonic acid",
+        "perfluoro(2-ethoxyethane) sulfonic acid",
+        "perfluoro-2-ethoxyethanesulfonic acid",
+        "perfluoro(2-ethoxyethane)sulfonate"
+      ],
+      "require_context": false,
+      "default_is_mixture": false
+    },
+    {
+      "id": "DTXSID8031865",
+      "label": "PFOA",
+      "domain": "pfas",
+      "cohort": "legacy_comparator",
+      "enabled_v0": true,
+      "cas": [
+        "335-67-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFOA",
+        "n-PFOA",
+        "L-PFOA",
+        "br-PFOA"
+      ],
+      "aliases_ci": [
+        "perfluorooctanoic acid",
+        "perfluorooctanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID3031864",
+      "label": "PFOS",
+      "domain": "pfas",
+      "cohort": "legacy_comparator",
+      "enabled_v0": true,
+      "cas": [
+        "1763-23-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFOS",
+        "n-PFOS",
+        "L-PFOS",
+        "br-PFOS"
+      ],
+      "aliases_ci": [
+        "perfluorooctane sulfonic acid",
+        "perfluorooctanesulfonic acid",
+        "perfluorooctane sulfonate",
+        "perfluorooctanesulfonate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID7040150",
+      "label": "PFHxS",
+      "domain": "pfas",
+      "cohort": "legacy_comparator",
+      "enabled_v0": true,
+      "cas": [
+        "355-46-4"
+      ],
+      "salt_forms": [
+        {
+          "dtxsid": "DTXSID3037709",
+          "cas": "3871-99-6",
+          "label": "PFHxS potassium salt"
+        }
+      ],
+      "aliases_cs": [
+        "PFHxS",
+        "n-PFHxS",
+        "L-PFHxS"
+      ],
+      "aliases_ci": [
+        "perfluorohexane sulfonic acid",
+        "perfluorohexanesulfonic acid",
+        "perfluorohexane sulfonate",
+        "perfluorohexanesulfonate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID8031863",
+      "label": "PFNA",
+      "domain": "pfas",
+      "cohort": "legacy_comparator",
+      "enabled_v0": true,
+      "cas": [
+        "375-95-1"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFNA"
+      ],
+      "aliases_ci": [
+        "perfluorononanoic acid",
+        "perfluorononanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "DTXSID3031860",
+      "label": "PFDA",
+      "domain": "pfas",
+      "cohort": "legacy_comparator",
+      "enabled_v0": true,
+      "cas": [
+        "335-76-2"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PFDA"
+      ],
+      "aliases_ci": [
+        "perfluorodecanoic acid",
+        "perfluorodecanoate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true
+    },
+    {
+      "id": "POLY:PS",
+      "label": "Polystyrene (PS)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9003-53-6"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PS-MP",
+        "PS-MPs",
+        "PS-NP",
+        "PS-NPs",
+        "PS-MPS",
+        "PS-NPS",
+        "PS MP",
+        "PS MPs",
+        "PS NP",
+        "PS NPs",
+        "PSMP",
+        "PSMPs",
+        "PSNP",
+        "PSNPs",
+        "PS-treated",
+        "PS-exposed",
+        "PS group",
+        "PS groups",
+        "PS-MP-exposed",
+        "PS-NP-exposed"
+      ],
+      "aliases_ci": [
+        "polystyrene",
+        "PS microplastic",
+        "PS microplastics",
+        "PS nanoplastic",
+        "PS nanoplastics",
+        "polystyrene microspheres",
+        "polystyrene beads",
+        "polystyrene microparticles",
+        "polystyrene nanoparticles",
+        "PS microspheres",
+        "PS beads"
+      ],
+      "short_aliases_cs": [
+        "PS"
+      ],
+      "full_names_ci": [
+        "polystyrene"
+      ],
+      "exclude_phrases_ci": [
+        "penicillin-streptomycin",
+        "penicillin/streptomycin",
+        "1% PS",
+        "phosphatidylserine"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PE",
+      "label": "Polyethylene (PE)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9002-88-4"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "HDPE",
+        "LDPE",
+        "LLDPE",
+        "PE-MP",
+        "PE-MPs",
+        "PE-NP",
+        "PE-NPs",
+        "PE MP",
+        "PE MPs",
+        "PE NP",
+        "PE NPs",
+        "PEMP",
+        "PEMPs",
+        "PENP",
+        "PENPs",
+        "PE-treated",
+        "PE-exposed",
+        "PE group",
+        "PE groups"
+      ],
+      "aliases_ci": [
+        "polyethylene",
+        "PE microplastic",
+        "PE microplastics",
+        "PE nanoplastic",
+        "PE nanoplastics",
+        "polyethylene microparticles",
+        "polyethylene nanoparticles"
+      ],
+      "short_aliases_cs": [
+        "PE"
+      ],
+      "full_names_ci": [
+        "polyethylene"
+      ],
+      "exclude_phrases_ci": [
+        "polyethylene terephthalate",
+        "phosphatidylethanolamine",
+        "pulmonary embolism"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PP",
+      "label": "Polypropylene (PP)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9003-07-0"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PP-MP",
+        "PP-MPs",
+        "PP-MPS",
+        "PP-NP",
+        "PP-NPs",
+        "PP MP",
+        "PP MPs",
+        "PP NP",
+        "PP NPs",
+        "PPMP",
+        "PPMPs",
+        "PPNP",
+        "PPNPs",
+        "PP-treated",
+        "PP-exposed"
+      ],
+      "aliases_ci": [
+        "polypropylene",
+        "PP microplastic",
+        "PP microplastics",
+        "PP nanoplastic",
+        "PP nanoplastics",
+        "polypropylene microparticles",
+        "polypropylene nanoparticles"
+      ],
+      "short_aliases_cs": [
+        "PP"
+      ],
+      "full_names_ci": [
+        "polypropylene"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PET",
+      "label": "Polyethylene terephthalate (PET)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "25038-59-9"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PET-MP",
+        "PET-MPs",
+        "PET-NP",
+        "PET-NPs",
+        "PET MP",
+        "PET MPs",
+        "PET NP",
+        "PET NPs",
+        "PETMP",
+        "PETMPs",
+        "PETNP",
+        "PETNPs",
+        "PET-treated",
+        "PET-exposed",
+        "PET group",
+        "PET groups"
+      ],
+      "aliases_ci": [
+        "polyethylene terephthalate",
+        "PET microplastic",
+        "PET microplastics",
+        "PET nanoplastic",
+        "PET nanoplastics",
+        "polyethylene terephthalate microparticles",
+        "polyethylene terephthalate nanoparticles",
+        "PET fibers",
+        "PET fibres"
+      ],
+      "short_aliases_cs": [
+        "PET"
+      ],
+      "full_names_ci": [
+        "polyethylene terephthalate"
+      ],
+      "exclude_phrases_ci": [
+        "PET scan",
+        "PET-CT",
+        "PET/CT",
+        "PET imaging",
+        "FDG-PET",
+        "positron emission tomography"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PVC",
+      "label": "Polyvinyl chloride (PVC)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9002-86-2"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PVC",
+        "PVC-MP",
+        "PVC-MPs",
+        "PVC-NP",
+        "PVC-NPs",
+        "PVC MP",
+        "PVC MPs",
+        "PVC NP",
+        "PVC NPs",
+        "PVCMP",
+        "PVCMPs",
+        "PVCNP",
+        "PVCNPs"
+      ],
+      "aliases_ci": [
+        "polyvinyl chloride",
+        "polyvinyl chloride microparticles",
+        "polyvinyl chloride nanoparticles"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PA",
+      "label": "Polyamide / Nylon (PA)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "25038-54-4",
+        "32131-17-2"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PA6",
+        "PA66",
+        "PA-MP",
+        "PA-MPs",
+        "PA-NP",
+        "PA-NPs",
+        "PA MP",
+        "PA MPs",
+        "PA NP",
+        "PA NPs",
+        "PAMP",
+        "PAMPs",
+        "PANP",
+        "PANPs"
+      ],
+      "aliases_ci": [
+        "polyamide",
+        "nylon",
+        "polyamide microparticles",
+        "polyamide nanoparticles",
+        "nylon microplastics",
+        "nylon microfibers",
+        "nylon microfibres"
+      ],
+      "short_aliases_cs": [
+        "PA"
+      ],
+      "full_names_ci": [
+        "polyamide",
+        "nylon"
+      ],
+      "exclude_phrases_ci": [
+        "plasminogen activator",
+        "phosphatidic acid",
+        "physical activity"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID).",
+      "epmc_query_terms": [
+        "polyamide",
+        "nylon",
+        "PA6",
+        "PA66",
+        "PA-MP",
+        "PA-MPs"
+      ]
+    },
+    {
+      "id": "POLY:PMMA",
+      "label": "Poly(methyl methacrylate) (PMMA)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9011-14-7"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PMMA",
+        "PMMA-MP",
+        "PMMA-MPs",
+        "PMMA-NP",
+        "PMMA-NPs",
+        "PMMA MP",
+        "PMMA MPs",
+        "PMMA NP",
+        "PMMA NPs",
+        "PMMAMP",
+        "PMMANP",
+        "PMMANPs"
+      ],
+      "aliases_ci": [
+        "poly(methyl methacrylate)",
+        "polymethyl methacrylate",
+        "PMMA microparticles",
+        "PMMA nanoparticles"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PU",
+      "label": "Polyurethane (PU)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PUR",
+        "PU-MP",
+        "PU-MPs",
+        "PU-NP",
+        "PU-NPs",
+        "PU MP",
+        "PU MPs",
+        "PU NP",
+        "PU NPs"
+      ],
+      "aliases_ci": [
+        "polyurethane"
+      ],
+      "short_aliases_cs": [
+        "PU"
+      ],
+      "full_names_ci": [
+        "polyurethane"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "No single CAS registry number assigned (heterogeneous polymer family or complex particle mixture)."
+    },
+    {
+      "id": "POLY:PLA",
+      "label": "Polylactic acid (PLA)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "26100-51-6"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PLA-MP",
+        "PLA-MPs",
+        "PLA-NP",
+        "PLA-NPs",
+        "PLA MP",
+        "PLA MPs",
+        "PLA NP",
+        "PLA NPs",
+        "PLAMP",
+        "PLAMPs",
+        "PLANP",
+        "PLANPs"
+      ],
+      "aliases_ci": [
+        "polylactic acid",
+        "poly(lactic acid)",
+        "polylactide",
+        "polylactic acid microparticles",
+        "polylactic acid nanoparticles"
+      ],
+      "short_aliases_cs": [
+        "PLA"
+      ],
+      "full_names_ci": [
+        "polylactic acid",
+        "poly(lactic acid)",
+        "polylactide"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PBAT",
+      "label": "Polybutylene adipate terephthalate (PBAT)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "55231-08-8"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PBAT",
+        "PBAT-MP",
+        "PBAT-MPs",
+        "PBAT-NP",
+        "PBAT-NPs",
+        "PBAT MP",
+        "PBAT MPs",
+        "PBAT NP",
+        "PBAT NPs"
+      ],
+      "aliases_ci": [
+        "polybutylene adipate terephthalate"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PC",
+      "label": "Polycarbonate (PC)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "25037-45-0"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PC-MP",
+        "PC-MPs",
+        "PC-NP",
+        "PC-NPs",
+        "PC MP",
+        "PC MPs",
+        "PC NP",
+        "PC NPs"
+      ],
+      "aliases_ci": [
+        "polycarbonate"
+      ],
+      "short_aliases_cs": [
+        "PC"
+      ],
+      "full_names_ci": [
+        "polycarbonate"
+      ],
+      "exclude_phrases_ci": [
+        "principal component",
+        "phosphatidylcholine"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:ABS",
+      "label": "Acrylonitrile butadiene styrene (ABS)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9003-56-9"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "ABS-MP",
+        "ABS-MPs",
+        "ABS-NP",
+        "ABS-NPs",
+        "ABS MP",
+        "ABS MPs",
+        "ABS NP",
+        "ABS NPs"
+      ],
+      "aliases_ci": [
+        "acrylonitrile butadiene styrene"
+      ],
+      "short_aliases_cs": [
+        "ABS"
+      ],
+      "full_names_ci": [
+        "acrylonitrile butadiene styrene"
+      ],
+      "exclude_phrases_ci": [
+        "absorbance"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:PTFE",
+      "label": "Polytetrafluoroethylene (PTFE)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [
+        "9002-84-0"
+      ],
+      "salt_forms": [],
+      "aliases_cs": [
+        "PTFE",
+        "PTFE-MP",
+        "PTFE-MPs",
+        "PTFE-NP",
+        "PTFE-NPs",
+        "PTFE MP",
+        "PTFE MPs",
+        "PTFE NP",
+        "PTFE NPs"
+      ],
+      "aliases_ci": [
+        "polytetrafluoroethylene"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "Representative polymer CAS registry number (polymers are polydisperse mixtures without a single molecular EPA DTXSID)."
+    },
+    {
+      "id": "POLY:TWP",
+      "label": "Tire / Tyre Wear Particles (TWP)",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [],
+      "salt_forms": [],
+      "aliases_cs": [
+        "TWP",
+        "TWPs",
+        "TRWP",
+        "TRWPs"
+      ],
+      "aliases_ci": [
+        "tire wear particle",
+        "tire wear particles",
+        "tyre wear particle",
+        "tyre wear particles",
+        "tire and road wear"
+      ],
+      "require_context": true,
+      "default_is_mixture": true,
+      "enabled": true,
+      "cas_note": "No single CAS registry number assigned (heterogeneous polymer family or complex particle mixture).",
+      "epmc_query_terms": [
+        "tire wear particle",
+        "tire wear particles",
+        "tyre wear particle",
+        "tyre wear particles",
+        "TRWP",
+        "TWP"
+      ]
+    },
+    {
+      "id": "POLY:UNSPECIFIED_MP_NP",
+      "label": "Unspecified microplastic / nanoplastic",
+      "domain": "polymer",
+      "cohort": "micro_nanoplastic",
+      "enabled_v0": true,
+      "cas": [],
+      "salt_forms": [],
+      "aliases_cs": [
+        "MPs",
+        "NPs",
+        "MNPs",
+        "MP/NP",
+        "MP burden",
+        "MP concentration",
+        "MP concentrations",
+        "MP exposure",
+        "MP group",
+        "MP level",
+        "MP levels",
+        "MP groups",
+        "MP-exposed",
+        "MPs-exposed",
+        "NP-exposed",
+        "NPs-exposed",
+        "MP-treated",
+        "NP-treated",
+        "MNP-exposed"
+      ],
+      "aliases_ci": [
+        "microplastic",
+        "microplastics",
+        "nanoplastic",
+        "nanoplastics"
+      ],
+      "short_aliases_cs": [
+        "MP",
+        "NP",
+        "MNP"
+      ],
+      "full_names_ci": [
+        "microplastic",
+        "microplastics",
+        "nanoplastic",
+        "nanoplastics"
+      ],
+      "exclude_phrases_ci": [
+        "magnetic nanoparticle",
+        "magnetic nanoparticles",
+        "mean platelet",
+        "metalloproteinase",
+        "silver nanoparticle",
+        "gold nanoparticle",
+        "zinc oxide nanoparticle",
+        "TiO2 nanoparticle",
+        "silica nanoparticle"
+      ],
+      "require_context": true,
+      "default_is_mixture": false,
+      "enabled": true,
+      "cas_note": "No single CAS registry number assigned (heterogeneous polymer family or complex particle mixture).",
+      "epmc_query_terms": [
+        "microplastic",
+        "microplastics",
+        "nanoplastic",
+        "nanoplastics"
+      ]
+    }
+  ],
+  "enums": {
+    "study_scope": [
+      "toxicity_or_health",
+      "toxicokinetics_bioaccumulation",
+      "occurrence_or_exposure_only",
+      "remediation_or_analytical_only",
+      "out_of_scope"
+    ],
+    "endpoint_category": [
+      "hepatotoxicity",
+      "nephrotoxicity",
+      "pulmonary_respiratory",
+      "endocrine_disruption",
+      "reproductive_developmental",
+      "immunotoxicity",
+      "neurotoxicity",
+      "oxidative_stress_inflammation",
+      "cardiovascular_metabolic",
+      "gut_microbiome",
+      "carcinogenicity_genotoxicity",
+      "tissue_accumulation_kinetics",
+      "general_toxicity_mortality",
+      "other_biological"
+    ],
+    "direction": [
+      "adverse_effect",
+      "no_observed_effect",
+      "unclear"
+    ],
+    "aggregated_direction": [
+      "adverse_effect",
+      "no_observed_effect",
+      "mixed",
+      "unclear"
+    ],
+    "evidence_tier": [
+      "in_silico",
+      "cell_free",
+      "in_vitro",
+      "animal",
+      "human_observational",
+      "human_clinical",
+      "unclear"
+    ],
+    "organism_group": [
+      "human",
+      "mouse",
+      "rat",
+      "other_mammal",
+      "fish",
+      "bird",
+      "amphibian",
+      "invertebrate",
+      "plant_algae",
+      "microorganism",
+      "cell_line_human",
+      "cell_line_animal",
+      "cell_free_molecular",
+      "unclear"
+    ],
+    "particle_size_class": [
+      "nanoplastic_lt_1um",
+      "microplastic_1um_5mm",
+      "mixed_size",
+      "unspecified"
+    ],
+    "section_origin": [
+      "methods",
+      "results",
+      "results_and_discussion"
+    ]
+  }
+}

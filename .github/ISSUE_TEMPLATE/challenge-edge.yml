@@ -1,0 +1,55 @@
+name: Challenge an Evidence Edge
+description: Report a potential extraction, classification, attribution, or retraction error in TraceProof.
+title: "Challenge edge <edge_id> (<PMCID>)"
+labels: ["edge-challenge", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for auditing **TraceProof**. Please provide the deterministic `edge_id` and `PMCID` from the evidence card so maintainers can reproduce and adjudicate the finding.
+        Confirmed errors are marked `AUDIT_REJECTED`, removed from the public Atlas, and documented in `CORRECTIONS.md`.
+  - type: input
+    id: edge_id
+    attributes:
+      label: Deterministic edge_id (16-char hex)
+      description: Found in the top-right corner of the Evidence Card (`#edge/<edge_id>`) or in `traceproof_edges.csv` / `.jsonl`.
+      placeholder: "e.g., 9f84c2a10b3e7d12"
+    validations:
+      required: true
+  - type: input
+    id: pmcid
+    attributes:
+      label: Source PMCID
+      placeholder: "e.g., PMC13287238"
+    validations:
+      required: true
+  - type: input
+    id: substance_id
+    attributes:
+      label: Substance ID (EPA DTXSID or POLY:*)
+      placeholder: "e.g., DTXSID70880215"
+    validations:
+      required: false
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Nature of the error
+      options:
+        - Wrong direction (e.g., adverse_effect vs no_observed_effect vs unclear)
+        - Secondary citation leak (reports another paper, not primary results)
+        - Substance misattribution / wrong chemical or polymer
+        - Missing statistical caveat (non-significant follow-up or multiple-testing FDR/Bonferroni)
+        - Wrong evidence tier or organism group
+        - Wrong or missing dose / exposure metric
+        - Retracted article or unflagged erratum
+        - License / attribution concern
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Evidence from the source article
+      description: Quote the relevant surrounding sentence(s) from Europe PMC / DOI and explain why the record should be corrected or rejected.
+    validations:
+      required: true

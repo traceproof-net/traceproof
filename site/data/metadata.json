@@ -1,0 +1,231 @@
+{
+  "project": "TraceProof",
+  "release": "Public Preview v0.2",
+  "generated_utc": "2026-12-26T13:58:04Z",
+  "last_recheck_utc": "2026-12-26T09:07:01Z",
+  "denominators_fetched_utc": "2026-12-24T16:52:49Z",
+  "schema_version": "0.2.0",
+  "validator_version": "2.0.0",
+  "vocab_version": "1.0.0",
+  "normalizer_version": "jats-canon-v1",
+  "prompt_sha256": "a74f62f264295534805a94ffd46dea2d88bb65ccf1b4de1169b7cf7b78d089ef",
+  "model_pairs": [
+    "qwen4-35b-rd + medgemma2-26b-rd"
+  ],
+  "license_data": "CC-BY-4.0",
+  "license_code": "MIT",
+  "repo_issues_url": "https://github.com/traceproof-net/traceproof/issues/new",
+  "summary": {
+    "total_papers": 1049,
+    "pass_papers": 706,
+    "paired_papers": 705,
+    "unique_consensus_studies": 124,
+    "consensus_records": 375,
+    "verified_count": 254,
+    "audit_only_count": 121,
+    "disputed_count": 71,
+    "single_model_count": 2646,
+    "audit_rejected_count": 10,
+    "unique_substances_with_consensus": 31,
+    "mixed_rollup_count": 2,
+    "head_to_head_papers": 23,
+    "sieve_counts": {
+      "PASS": 706,
+      "REJECT_LICENSE": 1,
+      "REJECT_RETRACTION_OR_TYPE": 73,
+      "SKIP_NO_RESULTS": 40,
+      "SKIP_NO_TARGET_SUBSTANCE": 229
+    },
+    "scope_counts": {
+      "occurrence_or_exposure_only": 329,
+      "out_of_scope": 73,
+      "remediation_or_analytical_only": 323,
+      "reproductive_developmental": 1,
+      "tissue_accumulation_kinetics": 1,
+      "toxicity_or_health": 618,
+      "toxicokinetics_bioaccumulation": 68,
+      "toxicology_or_health": 2
+    },
+    "edge_status_counts": {
+      "AUDIT_REJECTED": 10,
+      "CONSENSUS_AUDIT_ONLY": 121,
+      "DISPUTED": 71,
+      "SINGLE_MODEL": 2646,
+      "VERIFIED_CONSENSUS": 254
+    }
+  },
+  "audit_scorecard": {
+    "generated_utc": "2026-12-26T09:29:50Z",
+    "audits_included": [
+      "Stage 0 M3 random sample (n=26 promoted + 4 DISPUTED)",
+      "Stage 0 M5 targeted delta (n=24 promoted + 4 DISPUTED)",
+      "Stage 1a M4 random delta sample (n=35 promoted; plus 100% TFA/Fayetteville-5 check: 0 FP)",
+      "Stage 2a+ G4 white-spot delta sample (n=25 promoted, incl. 100% PFMOBA & TWP; 0 HARD_ERROR)",
+      "Stage 2a+ Gate #2A independent Claude Code audit of v1->v2 status diffs (n=22: 21/22 justified, 0/22 overblocked)"
+    ],
+    "total_promoted_audited": 110,
+    "total_disputed_audited": 8,
+    "total_audited_all": 118,
+    "safe_labels_observed": 0,
+    "tfa_false_positives_observed": 0,
+    "secondary_citation_leaks_before_d2_fix": 1,
+    "secondary_citation_leaks_after_d2_fix": 0,
+    "by_direction": [
+      {
+        "label": "adverse_effect (cumulative M3 + M5 + Stage 1a + Stage 2a G4)",
+        "audited": 75,
+        "strict_ok": 58,
+        "borderline": 12,
+        "ok_plus_borderline": 70,
+        "hard_errors": 5,
+        "strict_pct": 77.3,
+        "strict_ci_low": 66.7,
+        "strict_ci_high": 85.3,
+        "ok_borderline_pct": 93.3,
+        "ok_borderline_ci_low": 85.3,
+        "ok_borderline_ci_high": 97.1
+      },
+      {
+        "label": "no_observed_effect (cumulative M3 + M5 + Stage 1a + Stage 2a G4)",
+        "audited": 16,
+        "strict_ok": 10,
+        "borderline": 5,
+        "ok_plus_borderline": 15,
+        "hard_errors": 1,
+        "strict_pct": 62.5,
+        "strict_ci_low": 38.6,
+        "strict_ci_high": 81.5,
+        "ok_borderline_pct": 93.8,
+        "ok_borderline_ci_low": 71.7,
+        "ok_borderline_ci_high": 98.9
+      },
+      {
+        "label": "unclear (cumulative M3 + M5 + Stage 1a + Stage 2a G4)",
+        "audited": 19,
+        "strict_ok": 19,
+        "borderline": 0,
+        "ok_plus_borderline": 19,
+        "hard_errors": 0,
+        "strict_pct": 100.0,
+        "strict_ci_low": 83.2,
+        "strict_ci_high": 100.0,
+        "ok_borderline_pct": 100.0,
+        "ok_borderline_ci_low": 83.2,
+        "ok_borderline_ci_high": 100.0
+      },
+      {
+        "label": "ALL PROMOTED CONSENSUS (M3 + M5 + Stage 1a + Stage 2a G4)",
+        "audited": 110,
+        "strict_ok": 87,
+        "borderline": 17,
+        "ok_plus_borderline": 104,
+        "hard_errors": 6,
+        "strict_pct": 79.1,
+        "strict_ci_low": 70.6,
+        "strict_ci_high": 85.6,
+        "ok_borderline_pct": 94.5,
+        "ok_borderline_ci_low": 88.6,
+        "ok_borderline_ci_high": 97.5
+      },
+      {
+        "label": "Stage 2a+ G4 White-Spot Delta only (n=25, Validator v2.0.0)",
+        "audited": 25,
+        "strict_ok": 22,
+        "borderline": 3,
+        "ok_plus_borderline": 25,
+        "hard_errors": 0,
+        "strict_pct": 88.0,
+        "strict_ci_low": 70.0,
+        "strict_ci_high": 95.8,
+        "ok_borderline_pct": 100.0,
+        "ok_borderline_ci_low": 86.7,
+        "ok_borderline_ci_high": 100.0
+      }
+    ],
+    "by_round": [
+      {
+        "label": "Stage 0 M3 random sample",
+        "audited": 26,
+        "strict_ok": 23,
+        "borderline": 2,
+        "ok_plus_borderline": 25,
+        "hard_errors": 1,
+        "strict_pct": 88.5,
+        "strict_ci_low": 71.0,
+        "strict_ci_high": 96.0,
+        "ok_borderline_pct": 96.2,
+        "ok_borderline_ci_low": 81.1,
+        "ok_borderline_ci_high": 99.3
+      },
+      {
+        "label": "Stage 0 M5 targeted delta",
+        "audited": 24,
+        "strict_ok": 16,
+        "borderline": 6,
+        "ok_plus_borderline": 22,
+        "hard_errors": 2,
+        "strict_pct": 66.7,
+        "strict_ci_low": 46.7,
+        "strict_ci_high": 82.0,
+        "ok_borderline_pct": 91.7,
+        "ok_borderline_ci_low": 74.2,
+        "ok_borderline_ci_high": 97.7
+      },
+      {
+        "label": "Stage 1a M4 random delta sample",
+        "audited": 35,
+        "strict_ok": 26,
+        "borderline": 6,
+        "ok_plus_borderline": 32,
+        "hard_errors": 3,
+        "strict_pct": 74.3,
+        "strict_ci_low": 57.9,
+        "strict_ci_high": 85.8,
+        "ok_borderline_pct": 91.4,
+        "ok_borderline_ci_low": 77.6,
+        "ok_borderline_ci_high": 97.0
+      },
+      {
+        "label": "Stage 2a+ G4 white-spot delta (Validator v2.0.0)",
+        "audited": 25,
+        "strict_ok": 22,
+        "borderline": 3,
+        "ok_plus_borderline": 25,
+        "hard_errors": 0,
+        "strict_pct": 88.0,
+        "strict_ci_low": 70.0,
+        "strict_ci_high": 95.8,
+        "ok_borderline_pct": 100.0,
+        "ok_borderline_ci_low": 86.7,
+        "ok_borderline_ci_high": 100.0
+      }
+    ],
+    "rejection_reasons": [
+      {
+        "category": "Secondary TK-RPF modeling reanalysis misclassified as primary animal/rat study (PMC9320915 P39)",
+        "count": 2,
+        "mitigation": "Auto-caught deterministically by Validator v2.0.0 (in_silico_or_modeling) & all 7 edges preserved as AUDIT_REJECTED."
+      },
+      {
+        "category": "Systematic review mislabeled as research-article in PMC XML (PMC12209754 — secondary citation leak)",
+        "count": 1,
+        "mitigation": "Blocked deterministically via D2 title review guard (REJECT_TITLE_REVIEW_RE); 3 edges purged."
+      },
+      {
+        "category": "Non-quote substance anchor without exposure term in quote (PMC13723744 P14)",
+        "count": 1,
+        "mitigation": "Caught deterministically by Validator v1.0.0 Rule 1 (*_no_exposure_term) & marked AUDIT_REJECTED."
+      },
+      {
+        "category": "Follow-up sentence 'not statistically significant' after adverse_effect quote (PMC13287238 P15)",
+        "count": 1,
+        "mitigation": "Caught deterministically by Validator v1.0.0 Rule 2a (followup_null_caveat) & marked AUDIT_REJECTED."
+      },
+      {
+        "category": "Contrastive failed-rescue quote misclassified as no_observed_effect (PMC10560979 P15)",
+        "count": 1,
+        "mitigation": "Caught deterministically by Validator v1.0.0 Rule 2b (contrastive_noe_caveat) & marked AUDIT_REJECTED."
+      }
+    ]
+  }
+}

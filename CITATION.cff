@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use TraceProof code, vocabulary, or open-access evidence exports, please cite both this software/dataset snapshot and the original CC-BY/CC0 primary studies."
+title: "TraceProof: Open Evidence Atlas for PFAS Replacements & Microplastics"
+type: software
+version: "0.2.0-preview"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/traceproof-net/traceproof"
+url: "https://traceproof.net"
+abstract: >-
+  TraceProof is an open-science, zero-AI-prose evidence atlas indexing verbatim,
+  deterministically anchored primary toxicology findings for emerging PFAS
+  replacements and microplastics/nanoplastics from CC-BY and CC0 Europe PMC
+  literature under blind dual-model consensus.
+keywords:
+  - PFAS
+  - regrettable substitutions
+  - microplastics
+  - nanoplastics
+  - toxicology
+  - open science
+  - evidence synthesis
+  - Europe PMC
+authors:
+  - name: "TraceProof Contributors"

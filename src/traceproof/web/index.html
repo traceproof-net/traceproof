@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceProof: what studies say about PFAS replacements and microplastics</title>
+<meta name="description" content="Open-access atlas of primary toxicology findings on PFAS replacements and microplastics, with exact source sentences checked character by character.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TraceProof: what studies say about PFAS replacements and microplastics">
+<meta property="og:description" content="Open-access atlas of primary toxicology findings on PFAS replacements and microplastics, with exact source sentences checked character by character.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<button type="button" class="skip-link" id="skip-link">Skip to content</button>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <div class="brand-group">
+      <button type="button" class="brand-btn" id="brand-home-btn" aria-label="TraceProof Home">
+        <img class="brand-logo" src="icons/logo.svg" width="38" height="38" alt="">
+        <span class="brand-text">
+          <span class="brand-name">TraceProof</span>
+          <span class="brand-badge" id="ribbon-release">Public Preview v0.2</span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="tab-bar" id="tab-bar" role="tablist" aria-label="Atlas views">
+      <button type="button" class="tab active" role="tab" aria-selected="true" aria-controls="panel-overview" data-tab="overview"><span id="tab-lbl-overview">Overview</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-matrix" data-tab="matrix"><span id="tab-lbl-matrix">Atlas</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-compare" data-tab="compare"><span id="tab-lbl-compare">Head-to-Head</span> <span class="tab-count" id="tab-h2h-count">—</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-cards" data-tab="cards"><span id="tab-lbl-cards">Evidence Cards</span> <span class="tab-count" id="tab-card-count">0</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-gaps" data-tab="gaps"><span id="tab-lbl-gaps">Corpus Gaps</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-methodology" data-tab="methodology"><span id="tab-lbl-methodology">Methodology &amp; Audit</span></button>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="profile-links-header" id="header-profiles" aria-label="Project profiles"></div>
+      <button type="button" class="topbar-cta" id="topbar-cta">Help check findings</button>
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" title="English">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="pl" aria-pressed="false" title="Polski">PL</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="invariant-strip" id="invariant-band" aria-label="Methodological invariant and disclaimer">
+  <div class="container invariant-strip-inner">
+    <p class="invariant-compact" id="invariant-line"></p>
+  </div>
+</section>
+
+<section class="controls-band hidden" id="controls-band" aria-label="Atlas filters">
+  <div class="container">
+    <div class="controls-bar">
+      <div class="seg" id="cohort-seg" role="group" aria-labelledby="lbl-cohort"></div>
+      <span class="sr-only" id="lbl-cohort">Group</span>
+      <div class="ctrl ctrl-search">
+        <label class="sr-only" for="f-search" id="lbl-search">Search</label>
+        <input id="f-search" type="search">
+      </div>
+      <button type="button" class="btn-ghost" id="btn-more-filters" aria-expanded="false" aria-controls="controls-advanced">More filters</button>
+    </div>
+
+    <div class="controls-advanced hidden" id="controls-advanced">
+      <div class="ctrl">
+        <label for="f-substance" id="lbl-substance">Substance</label>
+        <select id="f-substance"><option value="all">All substances</option></select>
+      </div>
+      <div class="ctrl">
+        <label for="f-direction" id="lbl-direction">Result</label>
+        <select id="f-direction">
+          <option value="all">All results</option>
+          <option value="adverse_effect">Adverse effect</option>
+          <option value="no_observed_effect">No observed effect</option>
+          <option value="unclear">Unclear</option>
+          <option value="disputed">Disputed</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="f-mixture" id="lbl-mixture">How it was tested</label>
+        <select id="f-mixture">
+          <option value="all">Alone and in mixtures</option>
+          <option value="single">Tested alone</option>
+          <option value="mixture">Tested in a mixture</option>
+        </select>
+      </div>
+      <div class="ctrl">
+        <label for="f-status" id="lbl-status">Agreement between AIs</label>
+        <select id="f-status">
+          <option value="consensus_all" selected>All agreed findings</option>
+          <option value="verified_only">Without caveats only</option>
+          <option value="with_disputed">Include disputed</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="controls-foot">
+      <div class="ladder-card" id="evidence-ladder-bar" aria-label="Type of evidence"></div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+    </div>
+    <div class="active-filters-bar">
+      <div class="chips hidden" id="active-filters-bar"></div>
+      <button type="button" class="btn-text hidden" id="btn-reset">Clear</button>
+    </div>
+  </div>
+</section>
+
+<main class="container main-content">
+  <div id="load-error" class="error-box hidden" role="alert"></div>
+  <noscript>
+    <div class="noscript-box" role="alert">
+      <p><strong>JavaScript is required to browse the TraceProof Atlas.</strong></p>
+      <p>Enable JavaScript to search substances, filter the evidence matrix, and read verbatim source quotes. You can still download the raw dataset files directly: <a href="data/traceproof_edges.csv">traceproof_edges.csv</a>, <a href="data/traceproof_edges.jsonl">traceproof_edges.jsonl</a>, <a href="data/traceproof_rollup.csv">traceproof_rollup.csv</a>, or <a href="data/atlas.json">atlas.json</a>.</p>
+      <p lang="pl"><strong>Do przeglądania Atlasu TraceProof wymagany jest JavaScript.</strong> Włącz JavaScript, aby wyszukiwać substancje, filtrować macierz dowodów i czytać dosłowne cytaty źródłowe. Pliki danych możesz pobrać bezpośrednio z powyższych linków.</p>
+    </div>
+  </noscript>
+
+  <!-- TAB 1: START / OVERVIEW (DEFAULT) -->
+  <section id="panel-overview" class="panel active" role="tabpanel" aria-labelledby="tab-lbl-overview">
+    <div class="hero-card">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow" id="hero-eyebrow">PFAS replacements and microplastics</p>
+        <h1 class="hero-title" id="hero-title">Open science, quoted word for word.</h1>
+        <p class="hero-subtitle" id="hero-subtitle"></p>
+        <div class="finder" id="finder">
+          <label class="finder-label" for="finder-input" id="finder-label">Look up a substance</label>
+          <input id="finder-input" class="finder-input" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="finder-list" aria-autocomplete="list">
+          <ul class="finder-list hidden" id="finder-list" role="listbox"></ul>
+          <div class="finder-chips" id="finder-chips"></div>
+        </div>
+        <div class="hero-cta-row">
+          <button type="button" class="btn-primary" id="cta-explore">Explore the Atlas</button>
+          <button type="button" class="btn-secondary-lg" id="cta-join">How to join</button>
+        </div>
+      </div>
+      <figure class="field" id="field">
+        <svg class="field-svg" id="field-svg" role="img" focusable="false"></svg>
+        <figcaption class="field-foot">
+          <div class="field-legend" id="field-legend"></div>
+          <p class="field-caption" id="field-caption"></p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="kpi-strip" id="kpi-strip" aria-label="Corpus summary"></div>
+
+    <section class="overview-section" aria-labelledby="live-example-heading">
+      <div class="section-head">
+        <h2 id="live-example-heading">Live example from the Atlas</h2>
+        <p id="live-example-sub"></p>
+      </div>
+      <div id="live-example-wrap"></div>
+    </section>
+
+    <section class="overview-section" aria-labelledby="vision-heading">
+      <div class="section-head">
+        <h2 id="vision-heading">How it works</h2>
+        <p id="vision-sub"></p>
+      </div>
+      <div class="steps-grid" id="vision-cards"></div>
+      <div class="judge">
+        <h3 class="judge-heading" id="judge-heading"></h3>
+        <p class="judge-sub" id="judge-sub"></p>
+        <div class="judge-grid" id="judge-grid"></div>
+      </div>
+      <p class="vision-limit"><span id="vision-limit"></span> <button type="button" class="btn-text" id="vision-limit-cta"></button></p>
+    </section>
+
+    <section class="overview-section check-section" id="overview-check" aria-labelledby="check-heading">
+      <div class="section-head">
+        <h2 id="check-heading">Read one yourself</h2>
+        <p id="check-sub"></p>
+      </div>
+      <div class="check-card" id="check-card"></div>
+    </section>
+
+    <section class="overview-section reach" aria-labelledby="reach-heading">
+      <div class="reach-text">
+        <h2 id="reach-heading"></h2>
+        <p id="reach-sub"></p>
+        <ul class="reach-legend" id="reach-legend"></ul>
+        <p class="reach-goal" id="reach-goal"></p>
+        <button type="button" class="btn-primary" id="reach-cta"></button>
+      </div>
+      <svg class="reach-svg" id="reach-svg" role="img" focusable="false"></svg>
+    </section>
+
+    <section class="overview-section join-band" id="overview-join" aria-labelledby="join-heading">
+      <div class="section-head">
+        <h2 id="join-heading">How you can help</h2>
+        <p id="join-sub"></p>
+      </div>
+      <div class="join-grid" id="join-cards"></div>
+    </section>
+
+    <section class="overview-section" aria-labelledby="roadmap-heading">
+      <div class="section-head">
+        <h2 id="roadmap-heading">Roadmap</h2>
+        <p id="roadmap-sub"></p>
+      </div>
+      <ol class="roadmap-grid" id="roadmap-list"></ol>
+    </section>
+
+    <section class="overview-section about" id="overview-about" aria-labelledby="about-heading">
+      <h2 id="about-heading"></h2>
+      <div class="about-text" id="about-text"></div>
+    </section>
+
+    <section class="overview-section faq" id="overview-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading"></h2>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+  </section>
+
+  <!-- TAB 2: ATLAS / EVIDENCE MATRIX -->
+  <section id="panel-matrix" class="panel" role="tabpanel" aria-labelledby="tab-lbl-matrix">
+    <div id="substance-banner" class="callout hidden"></div>
+    <div class="section-intro">
+      <h2 id="matrix-heading">Substance × Endpoint Evidence Matrix</h2>
+      <p id="matrix-intro">Click any populated cell to open the side panel with verbatim source quotes, doses, Europe PMC/DOI links, and error reporting — without losing your place. Dotted borders mark single, un-replicated studies.</p>
+    </div>
+
+    <div class="legend-bar" id="matrix-legend"></div>
+
+    <div class="matrix-wrap" id="matrix-wrap"></div>
+  </section>
+
+  <!-- TAB 3: HEAD-TO-HEAD COMPARISONS -->
+  <section id="panel-compare" class="panel" role="tabpanel" aria-labelledby="tab-lbl-compare">
+    <div class="section-intro">
+      <h2 id="compare-h2h-heading">1. Head-to-Head Comparisons (Replacement vs. Legacy PFAS in the Same Paper)</h2>
+      <p id="compare-h2h-intro">Direct within-study comparisons evaluating at least one PFAS replacement alongside at least one legacy comparator (PFOA, PFOS, PFHxS, PFNA, PFDA) in the same experimental or observational study.</p>
+    </div>
+    <div class="h2h-filters" id="h2h-filters" role="region" aria-label="Head-to-head comparison filters">
+      <div class="ctrl">
+        <label for="f-h2h-rep" id="lbl-h2h-rep">Replacement PFAS</label>
+        <select id="f-h2h-rep"><option value="all">All replacements</option></select>
+      </div>
+      <div class="ctrl">
+        <label for="f-h2h-leg" id="lbl-h2h-leg">Legacy Comparator</label>
+        <select id="f-h2h-leg"><option value="all">All legacy comparators</option></select>
+      </div>
+      <label class="tier-check"><input type="checkbox" id="f-h2h-shared"><span id="lbl-h2h-shared">Shared endpoints only</span></label>
+    </div>
+    <div id="h2h-wrap"></div>
+
+    <details class="plain-accordion section-spacer">
+      <summary id="compare-profile-heading">Number of studies for each PFAS</summary>
+      <p class="accordion-note" id="compare-profile-warn"></p>
+      <div class="table-wrap" id="profile-wrap"></div>
+    </details>
+  </section>
+
+  <!-- TAB 4: OPEN-ACCESS CORPUS GAPS -->
+  <section id="panel-gaps" class="panel" role="tabpanel" aria-labelledby="tab-lbl-gaps">
+    <div class="section-intro">
+      <h2 id="gaps-heading">Open-Access Corpus Gaps (!= Evidence of Absence)</h2>
+      <p id="gaps-callout"></p>
+    </div>
+    <div class="gap-stats" id="gap-stats"></div>
+    <div class="table-wrap" id="gaps-wrap"></div>
+    <div class="gaps-zero" id="gaps-zero"></div>
+  </section>
+
+  <!-- TAB 5: VERBATIM EVIDENCE CARDS -->
+  <section id="panel-cards" class="panel" role="tabpanel" aria-labelledby="tab-lbl-cards">
+    <div class="section-intro">
+      <h2 id="cards-heading">Verbatim Evidence Cards</h2>
+      <p id="cards-intro">Every record links directly to the source article in Europe PMC and DOI, preserves original dose/exposure text, distinguishes human observational associations from experimental studies, and provides a deterministic <code>edge_id</code> deep-link.</p>
+    </div>
+    <div id="deeplink-banner" class="callout hidden"></div>
+    <div class="pagination-bar hidden" id="pagination-top"></div>
+    <div id="cards-wrap"></div>
+    <div class="pagination-bar" id="pagination-bottom"></div>
+  </section>
+
+  <!-- TAB 6: TWO-LAYER METHODOLOGY & AUDIT -->
+  <section id="panel-methodology" class="panel" role="tabpanel" aria-labelledby="tab-lbl-methodology">
+    <div id="methodology-wrap"></div>
+  </section>
+</main>
+
+<!-- SLIDE-OVER DRAWER / MOBILE BOTTOM SHEET FOR MATRIX CELLS -->
+<dialog id="matrix-drawer" class="drawer" aria-labelledby="drawer-title">
+  <div class="drawer-shell">
+    <div class="drawer-grabber" aria-hidden="true"></div>
+    <header class="drawer-header">
+      <div class="drawer-title-group">
+        <span class="drawer-eyebrow" id="drawer-eyebrow">Matrix cell evidence</span>
+        <h3 class="drawer-title" id="drawer-title">Selected evidence</h3>
+        <p class="drawer-subtitle" id="drawer-subtitle"></p>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="Close panel">×</button>
+    </header>
+    <div class="drawer-body" id="drawer-body"></div>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col-main">
+      <div class="footer-brand-row">
+        <img class="footer-logo" src="icons/logo.svg" width="28" height="28" alt="">
+        <span id="footer-provenance">TraceProof Public Preview v0.2</span>
+      </div>
+      <p class="footer-disclaimer" id="footer-disclaimer"></p>
+      <p class="ribbon-meta-compact" id="ribbon-meta"></p>
+      <p class="footer-license" id="footer-license"></p>
+    </div>
+    <nav class="footer-col" aria-labelledby="footer-atlas-lbl">
+      <p class="footer-lbl" id="footer-atlas-lbl">Atlas</p>
+      <ul id="footer-atlas"></ul>
+    </nav>
+    <nav class="footer-col" aria-labelledby="footer-help-lbl">
+      <p class="footer-lbl" id="footer-help-lbl">Get involved</p>
+      <ul id="footer-help"></ul>
+    </nav>
+    <div class="footer-col">
+      <p class="footer-lbl" id="footer-profiles-lbl">Follow us</p>
+      <div class="profile-links-footer" id="footer-profiles"></div>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js" defer></script>
+<script src="atlas.js" defer></script>
+</body>
+</html>
